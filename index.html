@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Ejercicio de lógica de programación: comparación y ordenamiento de tres números con JavaScript.">
+
+    <title>Lógica de programación 1 | Comparador</title>
+
+    <!-- Bootstrap 5.3 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    
+</head>
+
+<body>
+
+    <header class="py-4">
+        <div class="container">
+
+            <p class="eyebrow mb-2">
+                GENERATION MX · JAVASCRIPT
+            </p>
+
+            <h1 class="display-5 fw-bold mb-2">
+                Comparador de números
+            </h1>
+
+            <p class="lead mb-0">
+                Ingresa tres números y descubre cómo se ordenan.
+            </p>
+
+        </div>
+    </header>
+
+    <main class="container py-5">
+
+        <section class="row justify-content-center">
+
+            <div class="col-lg-9 col-xl-8">
+
+                <div class="card app-card shadow-sm">
+
+                    <div class="card-body p-4 p-md-5">
+
+                        <div class="d-flex align-items-center gap-3 mb-4">
+
+                            <div class="icon-box">
+                                01
+                            </div>
+
+                            <div>
+                                <h2 class="h4 mb-1">
+                                    Analiza tres valores
+                                </h2>
+
+                                <p class="text-secondary mb-0">
+                                    Los datos se solicitarán mediante ventanas prompt.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <p class="mb-4">
+                            Presiona el botón para comenzar.
+                            El programa validará cada entrada antes de realizar
+                            las comparaciones.
+                        </p>
+
+                        <button
+                            id="startButton"
+                            class="btn btn-primary btn-lg w-100"
+                            type="button">
+
+                            Ingresar tres números
+
+                        </button>
+
+                        <!-- Mensajes del programa -->
+                        <div
+                            id="statusMessage"
+                            class="mt-3"
+                            role="status"
+                            aria-live="polite">
+                        </div>
+
+                        <!-- Resultados -->
+                        <section
+                            id="results"
+                            class="results mt-4 d-none"
+                            aria-labelledby="resultsTitle">
+
+                            <hr class="my-4">
+
+                            <h2 id="resultsTitle" class="h4 mb-4">
+                                Resultados del análisis
+                            </h2>
+
+                            <!-- Mayor, centro y menor -->
+                            <div class="row g-3 mb-4">
+
+                                <div class="col-md-4">
+                                    <div class="result-tile">
+
+                                        <span class="result-label">
+                                            Número mayor
+                                        </span>
+
+                                        <strong id="largestNumber">—</strong>
+
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="result-tile">
+
+                                        <span class="result-label">
+                                            Número del centro
+                                        </span>
+
+                                        <strong id="middleNumber">—</strong>
+
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="result-tile">
+
+                                        <span class="result-label">
+                                            Número menor
+                                        </span>
+
+                                        <strong id="smallestNumber">—</strong>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- Orden descendente -->
+                            <div class="mb-3">
+
+                                <h3 class="h6 text-uppercase text-secondary">
+                                    De mayor a menor
+                                </h3>
+
+                                <p
+                                    id="descendingOrder"
+                                    class="order-output mb-0">
+                                    —
+                                </p>
+
+                            </div>
+
+                            <!-- Orden ascendente -->
+                            <div class="mb-4">
+
+                                <h3 class="h6 text-uppercase text-secondary">
+                                    De menor a mayor
+                                </h3>
+
+                                <p
+                                    id="ascendingOrder"
+                                    class="order-output mb-0">
+                                    —
+                                </p>
+
+                            </div>
+
+                            <!-- Igualdad -->
+                            <div
+                                id="equalityMessage"
+                                class="alert mb-0"
+                                role="status">
+                            </div>
+
+                        </section>
+
+                    </div>
+
+                </div>
+
+                <p class="text-center text-secondary small mt-4">
+                    Práctica de lógica de programación · HTML · CSS · Bootstrap · JavaScript
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="py-3">
+
+        <div class="container text-center small">
+            Desarrollado como práctica de JavaScript.
+        </div>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
+    
+</body>
+
+</html>
