@@ -1,10 +1,11 @@
 
-# Lógica de programación 1 – Comparador de tres números
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7E806&width=435&lines=L%C3%B3gica+de+programaci%C3%B3n+1+%E2%80%93+Comparador+de+tres+n%C3%BAmeros)](https://github.com/AlexanderOlivieri/logica-programacion-1)
 
 Práctica de Generation MX desarrollada con **HTML5, CSS3, Bootstrap 5.3 y JavaScript**.
 
 El programa solicita tres números mediante `prompt()`, valida las entradas, identifica el mayor, el intermedio y el menor, y muestra los valores ordenados de ambas maneras.
 
+![portada_proyecto](https://github.com/AlexanderOlivieri/logica-programacion-1/blob/main/assets/images/LogicaDeProgramacion1Portada.png)
 ## Características
 
 - Solicita tres números mediante `prompt()`.
@@ -20,10 +21,17 @@ El programa solicita tres números mediante `prompt()`, valida las entradas, ide
 
 ## Tecnologías utilizadas
 
+ <p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,vscode,git,github" />
+  </a>
+</p>
+
 - HTML5
 - CSS3
 - JavaScript (JavaScript nativo)
 - Bootstrap 5.3
+- VSCODE
 - Git
 - GitHub
 
